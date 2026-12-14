@@ -1,0 +1,6 @@
+# Trial folders are kept locally to read failures; results.jsonl, summary.md and logs/ are published.
+results/runs/*/work/
+results/runs/*/homes/
+__pycache__/
+*.pyc
+.env

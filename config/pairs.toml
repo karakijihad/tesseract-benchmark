@@ -1,0 +1,12 @@
+# Each pair runs the same model in every harness it names, so the only difference is the harness.
+# `bench run --pair <name>` uses one pair. Effort is passed to every harness in the pair.
+
+[pairs.sonnet]
+model = "claude-sonnet-5-5"
+effort = "high"
+harnesses = ["tesseract", "claude-code"]
+
+[pairs.luna]
+model = "gpt-6-luna"
+effort = "high"
+harnesses = ["tesseract", "codex"]
